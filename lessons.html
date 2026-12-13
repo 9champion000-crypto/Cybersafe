@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberSafe | Learning Centre</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Cyber<span>Safe</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lessons.html">Learn</a></li>
+                <li><a href="quiz.html">Quizzes</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+
+            <a href="quiz.html" class="nav-button">Take a Quiz</a>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <p class="hero-tag">CYBERSAFE LEARNING CENTRE</p>
+
+            <h1>
+                Learn Today.<br>
+                Stay Protected <span>Tomorrow.</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore practical cybersecurity lessons designed
+                to help you recognise online threats and protect
+                your digital identity.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#lessons" class="primary-button">
+                    Explore Lessons →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="learning" id="lessons">
+
+        <div class="section-heading">
+            <p>YOUR LEARNING JOURNEY</p>
+
+            <h2>Explore Our Lessons</h2>
+
+            <p>
+                Build essential digital safety skills one lesson
+                at a time.
+            </p>
+        </div>
+
+
+        <div class="learning-cards">
+
+            <div class="card">
+                <div class="card-icon">🔐</div>
+
+                <h3>Password Security</h3>
+
+                <p>
+                    Learn how to create strong passwords,
+                    protect your accounts and use
+                    multi-factor authentication.
+                </p>
+
+                <a href="password.html">Read Lesson →</a>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">🎣</div>
+
+                <h3>Phishing Awareness</h3>
+
+                <p>
+                    Understand how phishing works and
+                    recognise suspicious emails,
+                    messages and links.
+                </p>
+
+                <a href="phishing.html">Read Lesson →</a>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">🛡️</div>
+
+                <h3>Online Privacy</h3>
+
+                <p>
+                    Discover how to manage your personal
+                    information and maintain privacy
+                    while using the internet.
+                </p>
+
+                <a href="privacy.html">Read Lesson →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="about" id="password">
+
+        <div class="section-heading">
+
+            <p>LESSON 01</p>
+
+            <h2>Password Security</h2>
+
+            <p>
+                Passwords help protect your digital accounts
+                from unauthorised access.
+
+                Use long, unique passwords for different
+                accounts and consider using a trusted
+                password manager.
+
+                Enable multi-factor authentication wherever
+                available for an additional layer of security.
+            </p>
+
+        </div>
+        
+        <button class="primary-button" onclick="markCompleted('password')">
+    Mark as Completed
+</button>
+
+<a href="phishing.html" class="primary-button">
+    Next Lesson →
+</a>
+
+    </section>
+
+
+    <section class="learning" id="phishing">
+
+        <div class="section-heading">
+
+            <p>LESSON 02</p>
+
+            <h2>Phishing Awareness</h2>
+
+            <p>
+                Phishing is a type of online scam where
+                attackers pretend to be trusted individuals
+                or organisations to trick people into
+                revealing sensitive information.
+
+                Be cautious of unexpected messages,
+                suspicious links and requests for personal
+                information. Verify the sender through
+                an independent, trusted channel.
+            </p>
+
+        </div>
+        <button class="primary-button" onclick="markCompleted('phishing')">
+    Mark as Completed
+</button>
+
+<a href="privacy.html" class="primary-button">
+    Next Lesson →
+</a>
+
+    </section>
+
+
+    <section class="about" id="privacy">
+
+        <div class="section-heading">
+
+            <p>LESSON 03</p>
+
+            <h2>Online Privacy</h2>
+
+            <p>
+                Online privacy involves controlling how
+                your personal information is collected,
+                shared and used.
+
+                Review your privacy settings, limit the
+                personal information you share publicly
+                and think carefully before granting
+                applications access to your information.
+            </p>
+
+        </div>
+        <button class="primary-button" onclick="markCompleted('privacy')">
+    Mark as Completed
+</button>
+
+<a href="password.html" class="primary-button">
+    Back to First Lesson ↑
+</a>
+
+    </section>
+
+
+    <section class="cta">
+
+        <h2>Ready to Test Your Knowledge?</h2>
+
+        <p>
+            See how much you've learned through
+            our interactive cybersecurity quizzes.
+        </p>
+
+        <a href="quiz.html" class="primary-button">
+            Take a Quiz →
+        </a>
+
+    </section>
+
+
+    <footer>
+
+        <h3>CyberSafe</h3>
+
+        <p>Learn. Understand. Stay Protected.</p>
+
+        <p class="copyright">
+            © 2026 CyberSafe. Independent Educational Concept Project.
+        </p>
+
+    </footer>
+<script src="js/lessons.js"></script>
+</body>
+</html>

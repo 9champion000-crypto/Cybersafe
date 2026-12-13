@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberSafe | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Cyber<span>Safe</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lessons.html">Learn</a></li>
+                <li><a href="quiz.html">Quizzes</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+
+            <a href="lessons.html" class="nav-button">Continue Learning</a>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <p class="hero-tag">YOUR LEARNING SPACE</p>
+
+            <h1>
+                Welcome to Your <span>Dashboard.</span>
+            </h1>
+
+            <p class="hero-description">
+                Track your learning journey, monitor your
+                progress and discover how much you've learned
+                about staying safe online.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="lessons.html" class="primary-button">
+                    Continue Learning →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="learning">
+
+        <div class="section-heading">
+
+            <p>YOUR PERFORMANCE</p>
+
+            <h2>Learning Overview</h2>
+
+            <p>
+                A quick look at your cybersecurity learning activities.
+            </p>
+
+        </div>
+
+
+        <div class="learning-cards">
+
+            <div class="card">
+                <div class="card-icon">📚</div>
+
+                <h3>Total Lessons</h3>
+
+                <h2 id="totalLessons">3</h2>
+
+                <p>Available learning topics</p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">✅</div>
+
+                <h3>Lessons Completed</h3>
+
+                <h2 id="completedLessons">0</h2>
+
+                <p>Lessons you have completed</p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">📝</div>
+
+                <h3>Quizzes Attempted</h3>
+
+                <h2 id="quizzesAttempted">0</h2>
+
+                <p>Your completed quizzes</p>
+            </div>
+
+            <div class="stat-card">
+    <h3>Latest Quiz Score</h3>
+    <p id="latestScore">0/5</p>
+</div>
+
+        </div>
+
+    </section>
+
+
+    <section class="about">
+
+        <div class="section-heading">
+
+            <p>YOUR PROGRESS</p>
+
+            <h2>Learning Progress</h2>
+
+            <p>
+                Keep learning and developing your digital safety skills.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Overall Learning Progress</h3>
+
+            <h2 id="progressPercentage">0%</h2>
+
+            <div style="
+                width: 100%;
+                height: 12px;
+                background: #dbeafe;
+                border-radius: 20px;
+                overflow: hidden;
+                margin: 20px 0;
+            ">
+
+                <div id="progressBar" style="
+                    width: 0%;
+                    height: 100%;
+                    background: #0284c7;
+                    transition: width 0.5s;
+                "></div>
+
+            </div>
+
+            <p id="progressMessage">
+                Start your first lesson to begin your journey!
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="learning">
+
+        <div class="section-heading">
+
+            <p>KEEP IMPROVING</p>
+
+            <h2>Continue Your Journey</h2>
+
+        </div>
+
+
+        <div class="learning-cards">
+
+            <div class="card">
+
+                <div class="card-icon">🔐</div>
+
+                <h3>Explore Lessons</h3>
+
+                <p>
+                    Continue learning essential cybersecurity concepts.
+                </p>
+
+                <a href="lessons.html">View Lessons →</a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">🎯</div>
+
+                <h3>Test Your Knowledge</h3>
+
+                <p>
+                    Challenge yourself with interactive quizzes.
+                </p>
+
+                <a href="quiz.html">Take Quiz →</a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">🌐</div>
+
+                <h3>Digital Safety</h3>
+
+                <p>
+                    Develop better habits for a safer online experience.
+                </p>
+
+                <a href="lessons.html">Keep Learning →</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <h3>CyberSafe</h3>
+
+        <p>Learn. Understand. Stay Protected.</p>
+
+        <p class="copyright">
+            © 2026 CyberSafe. Independent Educational Concept Project.
+        </p>
+
+    </footer>
+
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
